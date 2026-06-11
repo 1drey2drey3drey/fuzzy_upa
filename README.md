@@ -47,7 +47,7 @@ O **FuzzyTriage UPA** é um sistema de apoio à decisão clínica baseado em ló
 
 ```bash
 # 1. Clone o repositório (substitua pelo link real após criar no GitHub)
-git clone https://github.com/SEU_USUARIO/fuzzy-triagem-upa.git
+git clone https://github.com/1drey2drey3drey/fuzzy-triagem-upa.git
 cd fuzzy-triagem-upa
 
 # 2. (Recomendado) Crie um ambiente virtual
@@ -105,8 +105,7 @@ fuzzy-triagem-upa/
 │   └── cenarios_teste.png         # Comparativo visual dos testes
 │
 ├── 📂 docs/
-│   ├── relatorio_parte1_4.md      # Partes 1–4 do relatório técnico
-│   └── relatorio_parte5_7.md      # Partes 5–7 do relatório técnico
+│   └── FuzzyTriage_UPA_Relatorio.pdf      # Relatório técnico
 │
 ├── 📂 slides/
 │   └── slides_defesa.md           # Roteiro de slides para defesa oral
